@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" font-family="'Segoe UI', Helvetica, Arial, sans-serif"><title>From a chat to a searchable answer</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f6feb"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d9480f"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d1242f"/></marker><marker id="v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6e40c9"/></marker></defs>
+<rect width="960" height="430" rx="10" fill="#fff"/>
+<text x="24.0" y="42.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">1  A chat</text>
+<text x="278.0" y="42.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">2  A general FAQ entry</text>
+<text x="582.0" y="42.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">3  A point among similar topics</text>
+<rect x="24.0" y="86.0" width="184.0" height="62.0" rx="10" fill="#eef1f5" stroke="none" stroke-width="1.5" />
+<text x="26.0" y="79.0" font-size="13.5" fill="#59636e" text-anchor="start">Customer</text>
+<text x="38.0" y="112.0" font-size="15" fill="#1f2328" text-anchor="start">Hi, how often should</text>
+<text x="38.0" y="133.0" font-size="15" fill="#1f2328" text-anchor="start">I change the filter?</text>
+<rect x="40.0" y="184.0" width="190.0" height="62.0" rx="10" fill="#dbeafe" stroke="none" stroke-width="1.5" />
+<text x="42.0" y="177.0" font-size="13.5" fill="#59636e" text-anchor="start">Agent</text>
+<text x="54.0" y="210.0" font-size="15" fill="#1f2328" text-anchor="start">Every 6 months for the</text>
+<text x="54.0" y="231.0" font-size="15" fill="#1f2328" text-anchor="start">countertop model.</text>
+<line x1="232.0" y1="176.0" x2="268.0" y2="176.0" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="278.0" y="86.0" width="246.0" height="160.0" rx="8" fill="#fff" stroke="#1f6feb" stroke-width="1.5" />
+<text x="294.0" y="114.0" font-size="14" fill="#1f6feb" text-anchor="start" font-weight="600">Question</text>
+<text x="294.0" y="136.0" font-size="15" fill="#1f2328" text-anchor="start">How often should the</text>
+<text x="294.0" y="156.0" font-size="15" fill="#1f2328" text-anchor="start">countertop filter be changed?</text>
+<text x="294.0" y="190.0" font-size="14" fill="#1f6feb" text-anchor="start" font-weight="600">Answer</text>
+<text x="294.0" y="212.0" font-size="15" fill="#1f2328" text-anchor="start">Every 6 months.</text>
+<line x1="528.0" y1="166.0" x2="576.0" y2="166.0" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="582.0" y="62.0" width="354.0" height="276.0" rx="8" fill="#fafbfc" stroke="#c9d1d9" stroke-width="1.5" />
+<circle cx="692.0" cy="144.0" r="6.5" fill="#1f6feb" stroke="none" stroke-width="1.5" />
+<text x="728.0" y="149.0" font-size="14.5" fill="#1f2328" text-anchor="start">Changing the filter</text>
+<circle cx="735.0" cy="192.0" r="6.5" fill="#1f6feb" stroke="none" stroke-width="1.5" />
+<text x="747.0" y="197.0" font-size="14.5" fill="#1f2328" text-anchor="start">Slow water flow</text>
+<circle cx="640.0" cy="268.0" r="6.5" fill="#1f6feb" stroke="none" stroke-width="1.5" />
+<text x="652.0" y="273.0" font-size="14.5" fill="#1f2328" text-anchor="start">Returns</text>
+<circle cx="700.0" cy="296.0" r="6.5" fill="#1f6feb" stroke="none" stroke-width="1.5" />
+<text x="712.0" y="301.0" font-size="14.5" fill="#1f2328" text-anchor="start">Refund time</text>
+<circle cx="840.0" cy="250.0" r="6.5" fill="#1f6feb" stroke="none" stroke-width="1.5" />
+<text x="852.0" y="255.0" font-size="14.5" fill="#1f2328" text-anchor="start">Delivery</text>
+<circle cx="684.0" cy="130.0" r="34.0" fill="none" stroke="#d9480f" stroke-width="1.8" stroke-dasharray="5 4"/>
+<circle cx="676.0" cy="116.0" r="7.0" fill="#d9480f" stroke="none" stroke-width="1.5" />
+<line x1="730.0" y1="90.0" x2="686.0" y2="111.0" stroke="#d9480f" stroke-width="1.8" marker-end="url(#o)"/>
+<text x="734.0" y="92.0" font-size="15" fill="#d9480f" text-anchor="start" font-weight="600">"When do I replace it?"</text>
+<rect x="24.0" y="362.0" width="912.0" height="48.0" rx="8" fill="#eef1f5" stroke="none" stroke-width="1.5" />
+<circle cx="48.0" cy="386.0" r="6.5" fill="#1f6feb" stroke="none" stroke-width="1.5" />
+<text x="62.0" y="391.0" font-size="15" fill="#1f2328" text-anchor="start">Stored by this project</text>
+<circle cx="250.0" cy="386.0" r="7.0" fill="#d9480f" stroke="none" stroke-width="1.5" />
+<text x="264.0" y="391.0" font-size="15" fill="#1f2328" text-anchor="start">A later question, asked by your own search or chatbot. The nearest points are the best answers.</text>
+</svg>

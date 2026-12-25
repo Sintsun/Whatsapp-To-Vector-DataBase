@@ -48,6 +48,14 @@ flowchart TD
   store -.->|"embed text"| bedrock
 ```
 
+### Why a vector database
+
+Each FAQ entry is stored together with a vector, a list of numbers that describes its meaning. Texts with a similar meaning get vectors that lie close together, so a question can find the right entry even when it uses different words.
+
+![An invented chat becomes a general question and answer, which becomes a point near similar topics. A later question lands next to the matching entry](assets/vector-search-concept.svg)
+
+*Simplified to two dimensions; real vectors have many more. This project fills the database. Searching it is up to your own application.*
+
 ## Requirements
 
 For the script:
